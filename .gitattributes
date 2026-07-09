@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+*.sv linguist-language=SystemVerilog
+*.svh linguist-language=SystemVerilog
+
+*.html linguist-vendored
+*.css linguist-vendored
+*.js linguist-vendored
